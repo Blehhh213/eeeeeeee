@@ -21,7 +21,7 @@
   /*
     Theme Background
   */
-  --theme-background-image: url(https://imgur.com/a/kDoYVDR);
+  --theme-background-image: url(blob:https://imgur.com/934042bd-578a-4ae3-b505-b1399885fafb);
 
   /*
     Main Theme Transparency
